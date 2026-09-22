@@ -1,4 +1,35 @@
-# Fullstack Assessment - Senior (Node.js/Express + React/TypeScript)
+# Full-Stack Reliability Assessment
+
+A storefront and order-management assessment project focused on concurrency, payment idempotency, authorization, and frontend state correctness.
+
+## Purpose and status
+
+This repository contains the assessment scenario, starter implementation, and submission templates. The scenario intentionally includes defects; it is not presented as a hardened production storefront. The checked-in files include a backend service test, but do not establish that all assessment tasks are complete.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    UI["React / TypeScript frontend"] --> API["Express API"]
+    API --> PG["PostgreSQL"]
+    API --> Redis["Redis"]
+    API --> Gateway["Fake payment gateway"]
+```
+
+## Source map
+
+- [backend/src/services](backend/src/services) — order and payment behavior.
+- [backend/src/repositories](backend/src/repositories) — data access.
+- [backend/src/routes](backend/src/routes) — API routes.
+- [frontend/src/pages](frontend/src/pages) — catalogue, cart, orders, and administration.
+- [docker-compose.yml](docker-compose.yml) — development infrastructure.
+- [FINDINGS.template.md](FINDINGS.template.md) and [AI_NOTES.template.md](AI_NOTES.template.md) — assessment documentation templates.
+
+## Setup, tasks, and evaluation criteria
+
+The complete original assessment brief is preserved below. It includes setup commands, API endpoints, required deliverables, and the AI-use documentation expectations.
+
+## Fullstack Assessment - Senior (Node.js/Express + React/TypeScript)
 
 This repository is a pre-interview fullstack assessment starter.
 
@@ -156,3 +187,4 @@ Push your work to a private repo and share access, or submit a zip. Include:
 - `AI_NOTES.md`
 - All test files
 - Any infra changes (migrations, env, scripts)
+
